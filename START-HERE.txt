@@ -1,0 +1,39 @@
+================================================================================
+🏥 HOSPITAL APPOINTMENT MANAGEMENT SYSTEM
+================================================================================
+
+GETTING STARTED:
+
+1. Read QUICK-START.md for setup instructions
+2. Choose Local (XAMPP) or Online (InfinityFree) 
+3. Follow the step-by-step guide
+4. Login with: MOH / MOH123
+
+================================================================================
+
+LOCAL SETUP (10 minutes):
+- Install XAMPP → Start Apache & MySQL
+- Create database "hospital" and import hospital.sql
+- Copy files to C:\xampp\htdocs\hospital\
+- Open http://localhost/hospital
+
+ONLINE SETUP (20 minutes):
+- Sign up at infinityfree.com
+- Create database and import hospital.sql
+- Upload files to htdocs/
+- Edit config.php with your database info
+- Visit your website URL
+
+================================================================================
+
+IMPORTANT FILES:
+- config.php → Edit this with your database settings
+- hospital.sql → Import this to your database
+- QUICK-START.md → Detailed setup instructions
+- DEPLOY.md → Deployment options
+
+================================================================================
+
+⚠️ CHANGE DEFAULT PASSWORD AFTER FIRST LOGIN!
+
+================================================================================
