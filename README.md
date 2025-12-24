@@ -63,7 +63,3 @@ This system stores passwords in plain text. For production use, implement passwo
 - Check [QUICK-START.md](QUICK-START.md) for setup help
 - Check [DEPLOY.md](DEPLOY.md) for deployment options
 - Review troubleshooting sections in documentation
-
----
-
-Made for healthcare professionals
